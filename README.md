@@ -1,8 +1,11 @@
 # 全移位一致二点 Chowla 估计 · Uniform two-point Liouville correlations
 
+**项目首次验收**　[上游任务 #10732](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10732)于北京时间 2026-12-14 01:48:09 首次合入。全球优先权还需与同期二元 Elliott 定理的位移范围逐项比较。
+
+**数学影响力自评 · 四大刊级潜力**　结论同时控制从 1 到 N 的全部位移，包括随 N 变化的最坏位移。逐个固定 h 的消去估计不能直接推出这种一致性。结论限于二点相关。 此分档仅供选题参考，不代表获奖、录用或同行评议结论。
+
 **上游仓库**　[CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) · [原始证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/de916b56f3f918f45982ef25b9b99208d664fdeb/lean/Conjectures/Goldbach/ChowlaLiouvilleUniformShifts.lean) · [本仓 Lean 入口](Conjectures/Goldbach/ChowlaLiouvilleUniformShifts.lean)
 
-**上游首杀时间　2026-12-14 01:48:09（北京时间，UTC+8）**
 
 [@gfhdhytghd](https://github.com/gfhdhytghd) 的证明首次通过上游任务 `L-goldbach-chowla-liouville-uniform-shifts` 的核验并合入 `main`。首杀时间按 GitHub 记录的首次合入时刻计算。全球首证优先权尚未确认。
 
