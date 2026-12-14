@@ -13,17 +13,13 @@
 
 [![Lean proof and axioms](https://github.com/OurGoldbachProofs/liouville-uniform-shifts/actions/workflows/lean.yml/badge.svg)](https://github.com/OurGoldbachProofs/liouville-uniform-shifts/actions/runs/49195318485) · [主仓验收](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/de916b56f3f918f45982ef25b9b99208d664fdeb) · [公理检查](Audit.lean)
 
-令 $lambda(n)=(-1)^{Omega(n)}$，其中素因子按重数计。对每个 $
-arepsilon>0$，存在同一个 $N_0$，使所有 $Nge N_0$ 和所有 $1le hle N$ 同时满足
+令 $\lambda(n)=(-1)^{\Omega(n)}$，其中素因子按重数计。对每个 $\varepsilon>0$，存在同一个 $N_0$，使所有 $N\ge N_0$ 和所有 $1\le h\le N$ 同时满足
 
 $$
-left|sum_{n=1}^Nlambda(n)lambda(n+h)
-ight|le
-arepsilon N.
+\left|\sum_{n=1}^N\lambda(n)\lambda(n+h)\right|\le\varepsilon N.
 $$
 
-**Theorem.** The two-point Liouville correlation is $o(N)$ uniformly for every integer shift $1le hle N$. The threshold depends only on $
-arepsilon$.
+**Theorem.** The two-point Liouville correlation is $o(N)$ uniformly for every integer shift $1\le h\le N$. The threshold depends only on $\varepsilon$.
 
 ## 一致性与证明
 
