@@ -1,17 +1,29 @@
 # 全移位一致二点 Chowla 估计 · Uniform two-point Liouville correlations
 
-**2026 年 12 月 14 日 01:48:09（北京时间）**，[@gfhdhytghd](https://github.com/gfhdhytghd) 提交的 [Lean 证明](Conjectures/Goldbach/ChowlaLiouvilleUniformShifts.lean) 经主仓核验后[合入 PR #10732](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10732)。这是本题在主仓首次通过并合入的记录。下列文献对照截至当日，尚未确认全球首证优先权。
+**上游仓库**　[CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) · [原始证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/de916b56f3f918f45982ef25b9b99208d664fdeb/lean/Conjectures/Goldbach/ChowlaLiouvilleUniformShifts.lean) · [本仓 Lean 入口](Conjectures/Goldbach/ChowlaLiouvilleUniformShifts.lean)
+
+**上游首杀时间　2026-12-14 01:48:09（北京时间，UTC+8）**
+
+[@gfhdhytghd](https://github.com/gfhdhytghd) 的证明首次通过上游任务 `L-goldbach-chowla-liouville-uniform-shifts` 的核验并合入 `main`。首杀时间按 GitHub 记录的首次合入时刻计算。全球首证优先权尚未确认。
+
+| 上游事件 | 北京时间（UTC+8） | 证据 |
+|---|---|---|
+| 生成验收提交（Git 作者时间） | 2026-12-14 01:47:58 | [`de916b56f3`](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/de916b56f3f918f45982ef25b9b99208d664fdeb) |
+| 首次合入主分支 | **2026-12-14 01:48:09** | [PR #10732](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10732) |
 
 [![Lean proof and axioms](https://github.com/OurGoldbachProofs/liouville-uniform-shifts/actions/workflows/lean.yml/badge.svg)](https://github.com/OurGoldbachProofs/liouville-uniform-shifts/actions/runs/49195318485) · [主仓验收](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/de916b56f3f918f45982ef25b9b99208d664fdeb) · [公理检查](Audit.lean)
 
-令 $lambda(n)=(-1)^{Omega(n)}$，其中素因子按重数计。对每个 $arepsilon>0$，存在同一个 $N_0$，使所有 $Nge N_0$ 和所有 $1le hle N$ 同时满足
+令 $lambda(n)=(-1)^{Omega(n)}$，其中素因子按重数计。对每个 $
+arepsilon>0$，存在同一个 $N_0$，使所有 $Nge N_0$ 和所有 $1le hle N$ 同时满足
 
 $$
 left|sum_{n=1}^Nlambda(n)lambda(n+h)
-ight|learepsilon N.
+ight|le
+arepsilon N.
 $$
 
-**Theorem.** The two-point Liouville correlation is $o(N)$ uniformly for every integer shift $1le hle N$. The threshold depends only on $arepsilon$.
+**Theorem.** The two-point Liouville correlation is $o(N)$ uniformly for every integer shift $1le hle N$. The threshold depends only on $
+arepsilon$.
 
 ## 一致性与证明
 
